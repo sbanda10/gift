@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Valentine, Say Yes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-live="polite">
+        <p class="eyebrow">Officially Over-the-Top Valentine Request</p>
+        <h1>Will you be my Valentine?</h1>
+        <p class="subhead">Choose wisely. The universe is watching.</p>
+
+        <div class="buttons" role="group" aria-label="Valentine response buttons">
+          <button class="btn btn-yes" id="yesBtn">Yes</button>
+          <button class="btn btn-no" id="noBtn">No</button>
+        </div>
+
+        <div class="result" id="result" hidden>
+          <p id="resultText"></p>
+        </div>
+      </section>
+
+      <section class="stickers" aria-hidden="true">
+        <img src="assets/stickers/cute.webp" alt="sticker cute" class="sticker funny" style="--x: 10; --y: 14; --r: -8deg; --s: 0.85;" />
+        <img src="assets/stickers/cutooooo.webp" alt="sticker cutooooo" class="sticker funny" style="--x: 70; --y: 12; --r: 6deg; --s: 0.9;" />
+        <img src="assets/stickers/cutsie.webp" alt="sticker cutsie" class="sticker funny" style="--x: 42; --y: 8; --r: -3deg; --s: 0.78;" />
+        <img src="assets/stickers/sweet.webp" alt="sticker sweet" class="sticker funny" style="--x: 6; --y: 38; --r: -12deg; --s: 0.72;" />
+        <img src="assets/stickers/rithin.webp" alt="sticker rithin" class="sticker weird" style="--x: 82; --y: 42; --r: 8deg; --s: 0.72;" />
+        <img src="assets/stickers/ugly.webp" alt="sticker ugly" class="sticker weird" style="--x: 14; --y: 62; --r: 12deg; --s: 0.72;" />
+        <img src="assets/stickers/ugly2.webp" alt="sticker ugly2" class="sticker weird" style="--x: 68; --y: 60; --r: -6deg; --s: 0.82;" />
+        <img src="assets/stickers/weird2.webp" alt="sticker weird2" class="sticker weird" style="--x: 50; --y: 72; --r: 3deg; --s: 0.7;" />
+      </section>
+
+      <div class="hearts" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
