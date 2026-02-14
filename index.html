@@ -3,46 +3,97 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Valentine, Say Yes</title>
+    <title>Not A Robot Check</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bangers&family=Source+Sans+3:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page">
-      <section class="card" aria-live="polite">
-        <p class="eyebrow">Officially Over-the-Top Valentine Request</p>
-        <h1>Will you be my Valentine?</h1>
-        <p class="subhead">Choose wisely. The universe is watching.</p>
-
-        <div class="buttons" role="group" aria-label="Valentine response buttons">
-          <button class="btn btn-yes" id="yesBtn">Yes</button>
-          <button class="btn btn-no" id="noBtn">No</button>
-        </div>
-
-        <div class="result" id="result" hidden>
-          <p id="resultText"></p>
-        </div>
+    <main class="stage">
+      <section class="robot-card" id="robotCard">
+        <label class="robot-check">
+          <input type="checkbox" id="robotCheck" />
+          <span class="box" aria-hidden="true"></span>
+          <span class="label">I am not a robot</span>
+          <span class="brand">reCAPTCHA-ish</span>
+        </label>
       </section>
 
-      <section class="stickers" aria-hidden="true">
-        <img src="assets/stickers/cute.webp" alt="sticker cute" class="sticker funny" style="--x: 10; --y: 14; --r: -8deg; --s: 0.85;" />
-        <img src="assets/stickers/cutooooo.webp" alt="sticker cutooooo" class="sticker funny" style="--x: 70; --y: 12; --r: 6deg; --s: 0.9;" />
-        <img src="assets/stickers/cutsie.webp" alt="sticker cutsie" class="sticker funny" style="--x: 42; --y: 8; --r: -3deg; --s: 0.78;" />
-        <img src="assets/stickers/sweet.webp" alt="sticker sweet" class="sticker funny" style="--x: 6; --y: 38; --r: -12deg; --s: 0.72;" />
-        <img src="assets/stickers/rithin.webp" alt="sticker rithin" class="sticker weird" style="--x: 82; --y: 42; --r: 8deg; --s: 0.72;" />
-        <img src="assets/stickers/ugly.webp" alt="sticker ugly" class="sticker weird" style="--x: 14; --y: 62; --r: 12deg; --s: 0.72;" />
-        <img src="assets/stickers/ugly2.webp" alt="sticker ugly2" class="sticker weird" style="--x: 68; --y: 60; --r: -6deg; --s: 0.82;" />
-        <img src="assets/stickers/weird2.webp" alt="sticker weird2" class="sticker weird" style="--x: 50; --y: 72; --r: 3deg; --s: 0.7;" />
+      <section class="captcha" id="captchaScreen" hidden>
+        <header class="captcha-head">
+          <p>Select all images with</p>
+          <h1>gawk energy</h1>
+        </header>
+
+        <div class="captcha-grid" id="captchaGrid"></div>
+
+        <footer class="captcha-foot">
+          <button id="verifyBtn">VERIFY</button>
+        </footer>
       </section>
 
-      <div class="hearts" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
+      <section class="result" id="result" hidden>
+        <img
+          class="result-sticker s1"
+          src="assets/stickers/cutooooo.webp"
+          alt="sticker 1"
+        />
+        <img
+          class="result-sticker s2"
+          src="assets/stickers/ugly.webp"
+          alt="sticker 2"
+        />
+        <div class="speech-bubble" id="spicyBubble" hidden>ouu spicyyyyyy</div>
+        <div class="speech-bubble bubble-two" id="gawkyBubble1" hidden>yikes</div>
+        <div class="speech-bubble bubble-three" id="gawkyBubble2" hidden>
+          gawkyyy
+        </div>
+        <div class="speech-bubble bubble-four" id="gawkyBubble3" hidden>
+          as you should as you should.
+        </div>
+        <div class="speech-bubble bubble-fifa" id="fifaBubble" hidden>
+          I hate fifa.
+        </div>
+        <img
+          class="result-sticker s3"
+          src="assets/stickers/ugly2.webp"
+          alt="sticker 3"
+        />
+        <img
+          class="result-sticker s4"
+          src="assets/stickers/weird2.webp"
+          alt="sticker 4"
+        />
+        <img
+          class="result-sticker s5"
+          src="assets/stickers/weird3.webp"
+          alt="sticker 5"
+        />
+        <img
+          class="result-sticker s6"
+          src="assets/stickers/26266f5d-9bf4-4fd1-8581-ac987c672a63.webp"
+          alt="sticker 6"
+        />
+        <img
+          class="result-sticker s7"
+          src="assets/stickers/a1dddbf9-af33-4d70-895e-a5699314dd7e.webp"
+          alt="sticker 7"
+        />
+
+        <article class="result-card">
+          <p class="kicker">Request from SNEHA</p>
+          <h2>Will you be my Valentine?</h2>
+          <div class="result-actions">
+            <button type="button" class="yes" id="gawkBtn">gawk gawk gawk</button>
+            <button type="button" class="no" id="noBtnFinal">No</button>
+          </div>
+          <p class="result-feedback" id="resultFeedback" hidden></p>
+        </article>
+      </section>
     </main>
 
     <script src="script.js"></script>
